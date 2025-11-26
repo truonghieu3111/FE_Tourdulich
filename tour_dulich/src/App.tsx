@@ -1,17 +1,7 @@
-import "./App.css";
-import Register from "../pages/Register";
-import Login from "../pages/Login";
+import AppRouter from "./router";
 
 function App() {
-  return (
-    <>
-      <div>
-        {" "}
-        <Register></Register>
-        <Login />
-      </div>
-    </>
-  );
+  return <AppRouter />;
 }
 
 export default App;
